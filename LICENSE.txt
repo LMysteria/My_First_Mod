@@ -1,0 +1,11 @@
+Copyright (c) 2026 LMysteria. All rights reserved.
+
+This notice applies only to the original mod code and assets created by
+LMysteria.
+
+No permission is granted to use, copy, modify, or distribute those original
+materials without prior written permission from the copyright holder.
+
+This notice does not apply to NeoForged template files, which are covered by
+the terms in TEMPLATE_LICENSE.txt, or to Minecraft, NeoForge, or other
+third-party materials, which remain under their respective terms.
