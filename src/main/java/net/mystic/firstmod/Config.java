@@ -1,4 +1,4 @@
-package com.firstmod.machines;
+package net.mystic.firstmod;
 
 import java.util.List;
 import java.util.Set;

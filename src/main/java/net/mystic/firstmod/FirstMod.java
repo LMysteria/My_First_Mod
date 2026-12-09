@@ -1,4 +1,4 @@
-package com.firstmod.machines;
+package net.mystic.firstmod;
 
 import org.slf4j.Logger;
 

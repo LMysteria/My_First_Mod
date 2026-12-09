@@ -1,4 +1,4 @@
-package com.firstmod.machines;
+package net.mystic.firstmod;
 
 import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;
