@@ -3,7 +3,8 @@
   "item.firstmod.raw_bismuth": "Raw Bismuth",
 
   "block.firstmod.bismuth_block": "Block of Bismuth",
-  "block.firstmod.bismuth_ore": "Block Ore",
+  "block.firstmod.bismuth_ore": "Bismuth Ore",
+  "block.firstmod.bismuth_deepslate_ore": "Bismuth Deepslate Ore",
 
   "creativetab.firstmod.bismuth_items": "Bismuth Items",
   "creativetab.firstmod.bismuth_blocks": "Bismuth Blocks"
