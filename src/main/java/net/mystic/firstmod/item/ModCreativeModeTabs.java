@@ -16,6 +16,7 @@ public class ModCreativeModeTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TAB = 
         DeferredRegister.create(Registries.CREATIVE_MODE_TAB, FirstMod.MOD_ID);
 
+    //Bismuth item creative tab
     public static final Supplier<CreativeModeTab> BISMUTH_ITEMS_TAB = CREATIVE_MODE_TAB.register("bismuth_items_tab",
         () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.BISMUTH.get()))
             .title(Component.translatable("creativetab.firstmod.bismuth_items"))
@@ -24,6 +25,7 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.RAW_BISMUTH);
             }).build());
         
+    //Bismuth block creative tab
     public static final Supplier<CreativeModeTab> BISMUTH_BLOCK_TAB = CREATIVE_MODE_TAB.register("bismuth_blocks_tab",
         () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModBlocks.BISMUTH_BLOCK))
             .withTabsBefore(ResourceLocation.fromNamespaceAndPath(FirstMod.MOD_ID, "bismuth_items_tab"))
