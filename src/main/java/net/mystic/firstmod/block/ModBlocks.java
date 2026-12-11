@@ -10,6 +10,7 @@ import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.mystic.firstmod.FirstMod;
+import net.mystic.firstmod.block.Custom.MagicBlock;
 import net.mystic.firstmod.item.ModItems;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
@@ -32,6 +33,10 @@ public class ModBlocks {
     public static final DeferredBlock<Block> BISMUTH_DEEPSLATE_ORE = registerBlock("bismuth_deepslate_ore",
         () -> new DropExperienceBlock(UniformInt.of(2, 4), 
                 BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops().sound(SoundType.DEEPSLATE)));
+            
+    public static final DeferredBlock<Block> MAGIC_BLOCK = registerBlock("magic_block",
+        () -> new MagicBlock(BlockBehaviour.Properties.of()
+        .strength(2f).requiresCorrectToolForDrops()));
     
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block){
         DeferredBlock<T> toReturn = BLOCKS.register(name, block);
