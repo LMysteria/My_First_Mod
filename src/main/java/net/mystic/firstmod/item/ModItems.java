@@ -1,5 +1,6 @@
 package net.mystic.firstmod.item;
 
+import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.Item;
 import net.mystic.firstmod.FirstMod;
 import net.mystic.firstmod.item.Custom.ChiselItem;
@@ -25,7 +26,12 @@ public class ModItems {
     
     //Radish
     public static final DeferredItem<Item> RADISH = ITEMS.register("radish", 
-        () -> new Item(new Item.Properties().food(ModFoodProperties.RADISH)));
+        () -> new Item(new Item.Properties().food(ModFoodProperties.RADISH)) {
+            public void appendHoverText(net.minecraft.world.item.ItemStack stack, TooltipContext context, java.util.List<net.minecraft.network.chat.Component> tooltipComponents, net.minecraft.world.item.TooltipFlag tooltipFlag) {
+                tooltipComponents.add(Component.translatable("tooltip.firstmod.radish.tooltip"));
+                super.appendHoverText(stack, context, tooltipComponents, tooltipFlag);
+            };
+        });
 
     //Frostfire Ice
     public static final DeferredItem<Item> FROSTFIRE_ICE = ITEMS.register("frostfire_ice", 

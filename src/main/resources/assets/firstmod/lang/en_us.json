@@ -12,5 +12,11 @@
   "block.firstmod.magic_block": "Magic Block",
 
   "creativetab.firstmod.bismuth_items": "Bismuth Items",
-  "creativetab.firstmod.bismuth_blocks": "Bismuth Blocks"
+  "creativetab.firstmod.bismuth_blocks": "Bismuth Blocks",
+
+  "tooltip.firstmod.magic_block.tooltip": "This Block is very §9MAGICAL§r",
+
+  "tooltip.firstmod.chisel.shift_down": "This item can chisel Blocks into Brick",
+  "tooltip.firstmod.chisel": "Press §eShift§r for more Information",
+  "tooltip.firstmod.radish.tooltip": "Tastes really great!"
 }
